@@ -3,3 +3,4 @@
 * [The Complexity of Flood Filling Games](https://arxiv.org/pdf/1001.4420.pdf)
 * [How bad is the freedom to Flood-it?](http://www.lamsade.dauphine.fr/~mlampis/papers/floodit.pdf)
 * [On complexity of Flood Filling Games on Interval Graph Classes](https://arxiv.org/pdf/1206.6201.pdf)
+* [Parallelizing A* for a Flood-It Solver](http://solvefloodit.getforge.io/)
